@@ -1,0 +1,4888 @@
+{
+ "schema": "carbon.quad-family-interface",
+ "version": 2,
+ "build": "3478781",
+ "tier": "sm_depth",
+ "permutation": {
+  "SPACE_OBJECT_PPT_ENABLED": "SOPPT_ENABLED"
+ },
+ "members": {
+  "quaddetailv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 608,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap",
+    "PatternMask1Map",
+    "PatternMask2Map",
+    "Detail1Map",
+    "Detail2Map",
+    "Detail3Map"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralData": {
+     "vec4": 0,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1DiffuseColor": {
+     "vec4": 18,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1FresnelColor": {
+     "vec4": 19,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1Gloss": {
+     "vec4": 20,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "PMtl2DiffuseColor": {
+     "vec4": 21,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2FresnelColor": {
+     "vec4": 22,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2Gloss": {
+     "vec4": 23,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "Detail1Data": {
+     "vec4": 28,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Detail2Data": {
+     "vec4": 29,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Detail3Data": {
+     "vec4": 30,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "DetailAlbedoColor": {
+     "vec4": 31,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "DetailFresnelColor": {
+     "vec4": 32,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "DetailSelector": {
+     "vec4": 37,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "Detail1Data": {
+     "Component1": "scale",
+     "Component2": "intensity",
+     "Component3": "offset x",
+     "Component4": "offset y",
+     "Group": "Details",
+     "SasUiDescription": "Properties of the details level 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Detail1Map": {
+     "LodUvScale0": "Detail1Data.x",
+     "SasUiVisible": true
+    },
+    "Detail2Data": {
+     "Component1": "scale",
+     "Component2": "intensity",
+     "Component3": "offset x",
+     "Component4": "offset y",
+     "Group": "Details",
+     "SasUiDescription": "Properties of the details level 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Detail2Map": {
+     "LodUvScale0": "Detail2Data.x",
+     "SasUiVisible": true
+    },
+    "Detail3Data": {
+     "Component1": "scale",
+     "Component2": "intensity",
+     "Component3": "offset x",
+     "Component4": "offset y",
+     "Group": "Details",
+     "SasUiDescription": "Properties of the details level 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Detail3Map": {
+     "LodUvScale0": "Detail2Data.x",
+     "SasUiVisible": true
+    },
+    "DetailAlbedoColor": {
+     "Group": "Details",
+     "SasUiDescription": "Albedo color of all details",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "DetailFresnelColor": {
+     "Group": "Details",
+     "SasUiDescription": "Fresnel color of all details",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "DetailSelector": {
+     "Component1": "Material 1",
+     "Component2": "Material 2",
+     "Component3": "Material 3",
+     "Component4": "Material 4",
+     "Group": "Details",
+     "SasUiDescription": "Select detail strength per material",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralData": {
+     "Component1": "PaintMapInfluence",
+     "Component2": "UvSetSelector",
+     "Group": "General",
+     "SasUiDescription": "Various values for the whole shader",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PMtl1DiffuseColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1FresnelColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1Gloss": {
+     "Component1": "The pattern material 1 gloss factor",
+     "Group": "Pattern Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PMtl2DiffuseColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2FresnelColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2Gloss": {
+     "Component1": "The pattern material 2 gloss factor",
+     "Group": "Pattern Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PatternMask1Map": {
+     "SasUiVisible": true
+    },
+    "PatternMask2Map": {
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    }
+   }
+  },
+  "quadenvironmentv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 608,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "Detail1Map",
+    "Detail2Map"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "GeneralTiling": {
+     "vec4": 28,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "DetailData": {
+     "vec4": 29,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Detail1AlbedoColor": {
+     "vec4": 32,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "Detail1FresnelColor": {
+     "vec4": 33,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "Detail2AlbedoColor": {
+     "vec4": 34,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "Detail2FresnelColor": {
+     "vec4": 35,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "Detail1Material": {
+     "vec4": 36,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "Detail2Material": {
+     "vec4": 37,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": "GeneralTiling.y",
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "Detail1AlbedoColor": {
+     "Group": "Details",
+     "SasUiDescription": "Albedo color of detail 1",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Detail1FresnelColor": {
+     "Group": "Details",
+     "SasUiDescription": "Fresnel color of detail 1",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Detail1Map": {
+     "LodUvScale0": "DetailData.x",
+     "SasUiVisible": true
+    },
+    "Detail1Material": {
+     "Component1": "Material 1 Intensity",
+     "Component2": "Material 2 Intensity",
+     "Component3": "Material 3 Intensity",
+     "Component4": "Material 4 Intensity",
+     "Group": "Details",
+     "SasUiDescription": "Select materials for detail for 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Detail2AlbedoColor": {
+     "Group": "Details",
+     "SasUiDescription": "Albedo color of detail 2",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Detail2FresnelColor": {
+     "Group": "Details",
+     "SasUiDescription": "Fresnel color of detail 2",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Detail2Map": {
+     "LodUvScale0": "DetailData.x",
+     "SasUiVisible": true
+    },
+    "Detail2Material": {
+     "Component1": "Material 1 Intensity",
+     "Component2": "Material 2 Intensity",
+     "Component3": "Material 3 Intensity",
+     "Component4": "Material 4 Intensity",
+     "Group": "Details",
+     "SasUiDescription": "Select materials for detail for 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "DetailData": {
+     "Component1": "Detail 1 Scale",
+     "Component2": "Detail 2 Scale",
+     "Group": "Details",
+     "SasUiDescription": "Scaling of detail levels",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "DirtMap": {
+     "LodUvScale0": "GeneralTiling.y",
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GeneralTiling": {
+     "Component1": "Material Map",
+     "Component2": "Base Textures",
+     "Group": "General",
+     "SasUiDescription": "Tiling of main textures",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "GlowMap": {
+     "LodUvScale0": "GeneralTiling.y",
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": "GeneralTiling.x",
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": "GeneralTiling.y",
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": "GeneralTiling.y",
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    }
+   }
+  },
+  "quadglassv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 288,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "EveSceneFogVolumeMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSceneFogVolumeMap": {
+     "AutoRegister": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    }
+   }
+  },
+  "quadheatdetailv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 640,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap",
+    "PatternMask1Map",
+    "PatternMask2Map",
+    "HeatGlowNoiseMap",
+    "Detail1Map",
+    "Detail2Map"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralData": {
+     "vec4": 0,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1DiffuseColor": {
+     "vec4": 18,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1FresnelColor": {
+     "vec4": 19,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1Gloss": {
+     "vec4": 20,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "PMtl2DiffuseColor": {
+     "vec4": 21,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2FresnelColor": {
+     "vec4": 22,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2Gloss": {
+     "vec4": 23,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl1HeatGlowData": {
+     "vec4": 24,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl2HeatGlowData": {
+     "vec4": 25,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl3HeatGlowData": {
+     "vec4": 26,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl4HeatGlowData": {
+     "vec4": 27,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "GeneralHeatGlowColor": {
+     "vec4": 28,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Detail1Data": {
+     "vec4": 29,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Detail2Data": {
+     "vec4": 30,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "SecondaryDetail2Data": {
+     "vec4": 31,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Detail3Data": {
+     "vec4": 32,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "DetailAlbedoColor": {
+     "vec4": 33,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "DetailFresnelColor": {
+     "vec4": 34,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "DetailSelector": {
+     "vec4": 39,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "Detail1Data": {
+     "Component1": "scale",
+     "Component2": "intensity",
+     "Component3": "offset x",
+     "Component4": "offset y",
+     "Group": "Details",
+     "SasUiDescription": "Properties of the details level 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Detail1Map": {
+     "LodUvScale0": "Detail1Data.x",
+     "SasUiVisible": true
+    },
+    "Detail2Data": {
+     "Component1": "scale",
+     "Component2": "intensity",
+     "Component3": "offset x",
+     "Component4": "offset y",
+     "Group": "Details",
+     "SasUiDescription": "Properties of the details level 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Detail2Map": {
+     "LodUvScale0": "Detail2Data.x",
+     "SasUiVisible": true
+    },
+    "Detail3Data": {
+     "Component1": "scale",
+     "Component2": "intensity",
+     "Component3": "offset x",
+     "Component4": "offset y",
+     "Group": "Details",
+     "SasUiDescription": "Properties of the details level 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "DetailAlbedoColor": {
+     "Group": "Details",
+     "SasUiDescription": "Albedo color of all details",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "DetailFresnelColor": {
+     "Group": "Details",
+     "SasUiDescription": "Fresnel color of all details",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "DetailSelector": {
+     "Component1": "Material 1",
+     "Component2": "Material 2",
+     "Component3": "Material 3",
+     "Component4": "Material 4",
+     "Group": "Details",
+     "SasUiDescription": "Select detail strength per material",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralData": {
+     "Component1": "PaintMapInfluence",
+     "Component2": "UvSetSelector",
+     "Group": "General",
+     "SasUiDescription": "Various values for the whole shader",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "GeneralHeatGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "Heat exhaust color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "HeatGlowNoiseMap": {
+     "LodUvScale0": "min(Mtl1HeatGlowData.z, Mtl2HeatGlowData.z, Mtl3HeatGlowData.z, Mtl4HeatGlowData.z)",
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl1HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PMtl1DiffuseColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1FresnelColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1Gloss": {
+     "Component1": "The pattern material 1 gloss factor",
+     "Group": "Pattern Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PMtl2DiffuseColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2FresnelColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2Gloss": {
+     "Component1": "The pattern material 2 gloss factor",
+     "Group": "Pattern Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PatternMask1Map": {
+     "SasUiVisible": true
+    },
+    "PatternMask2Map": {
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    },
+    "SecondaryDetail2Data": {
+     "Component1": "scale",
+     "Component2": "intensity",
+     "Component3": "offset x",
+     "Component4": "offset y",
+     "Group": "Details",
+     "SasUiDescription": "Secondary scalar value for detail level 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    }
+   }
+  },
+  "quadheatv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 464,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap",
+    "PatternMask1Map",
+    "PatternMask2Map",
+    "HeatGlowNoiseMap"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralData": {
+     "vec4": 0,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1DiffuseColor": {
+     "vec4": 18,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1FresnelColor": {
+     "vec4": 19,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1Gloss": {
+     "vec4": 20,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "PMtl2DiffuseColor": {
+     "vec4": 21,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2FresnelColor": {
+     "vec4": 22,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2Gloss": {
+     "vec4": 23,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl1HeatGlowData": {
+     "vec4": 24,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl2HeatGlowData": {
+     "vec4": 25,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl3HeatGlowData": {
+     "vec4": 26,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "Mtl4HeatGlowData": {
+     "vec4": 27,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "GeneralHeatGlowColor": {
+     "vec4": 28,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralData": {
+     "Component1": "PaintMapInfluence",
+     "Component2": "UvSetSelector",
+     "Group": "General",
+     "SasUiDescription": "Various values for the whole shader",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "GeneralHeatGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "Heat exhaust color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "HeatGlowNoiseMap": {
+     "LodUvScale0": "min(Mtl1HeatGlowData.z, Mtl2HeatGlowData.z, Mtl3HeatGlowData.z, Mtl4HeatGlowData.z)",
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl1HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4HeatGlowData": {
+     "Component1": "boosterGain influence",
+     "Component2": "Shimmer speed",
+     "Component3": "Shimmer size",
+     "Component4": "Shimmer strength",
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 heat glow data",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PMtl1DiffuseColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1FresnelColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1Gloss": {
+     "Component1": "The pattern material 1 gloss factor",
+     "Group": "Pattern Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PMtl2DiffuseColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2FresnelColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2Gloss": {
+     "Component1": "The pattern material 2 gloss factor",
+     "Group": "Pattern Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PatternMask1Map": {
+     "SasUiVisible": true
+    },
+    "PatternMask2Map": {
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    }
+   }
+  },
+  "quadinstancedv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 384,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PatternMask1Map",
+    "PatternMask2Map"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1DiffuseColor": {
+     "vec4": 18,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1FresnelColor": {
+     "vec4": 19,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1Gloss": {
+     "vec4": 20,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "PMtl2DiffuseColor": {
+     "vec4": 21,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2FresnelColor": {
+     "vec4": 22,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2Gloss": {
+     "vec4": 23,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PMtl1DiffuseColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1FresnelColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1Gloss": {
+     "Component1": "The pattern material 1 gloss factor",
+     "Group": "Pattern Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PMtl2DiffuseColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2FresnelColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2Gloss": {
+     "Component1": "The pattern material 2 gloss factor",
+     "Group": "Pattern Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PatternMask1Map": {
+     "SasUiVisible": true
+    },
+    "PatternMask2Map": {
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    }
+   }
+  },
+  "quadoilv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 288,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "OilFilmLookupMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralData": {
+     "vec4": 0,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralData": {
+     "Component1": "PaintMapInfluence",
+     "Component2": "UvSetSelector",
+     "Group": "General",
+     "SasUiDescription": "Various values for the whole shader",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "OilFilmLookupMap": {
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    }
+   }
+  },
+  "quadsailsv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 464,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap",
+    "SailsDetailMap"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "SailsDetailData": {
+     "vec4": 28,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    },
+    "SailsDetailData": {
+     "Component1": "Scale",
+     "Component2": "Rotation",
+     "Component3": "Specular",
+     "Component4": "Alpha",
+     "Group": "Sails details",
+     "SasUiDescription": "Properties of the sails details (mostly for Minmatar)",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "SailsDetailMap": {
+     "SasUiVisible": true
+    }
+   }
+  },
+  "quadv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 384,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap",
+    "PatternMask1Map",
+    "PatternMask2Map"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralData": {
+     "vec4": 0,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1DiffuseColor": {
+     "vec4": 18,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1FresnelColor": {
+     "vec4": 19,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl1Gloss": {
+     "vec4": 20,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    },
+    "PMtl2DiffuseColor": {
+     "vec4": 21,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2FresnelColor": {
+     "vec4": 22,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "PMtl2Gloss": {
+     "vec4": 23,
+     "default": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralData": {
+     "Component1": "PaintMapInfluence",
+     "Component2": "UvSetSelector",
+     "Group": "General",
+     "SasUiDescription": "Various values for the whole shader",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PMtl1DiffuseColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1FresnelColor": {
+     "Group": "Pattern Material 1",
+     "SasUiDescription": "The pattern material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl1Gloss": {
+     "Component1": "The pattern material 1 gloss factor",
+     "Group": "Pattern Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PMtl2DiffuseColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2FresnelColor": {
+     "Group": "Pattern Material 2",
+     "SasUiDescription": "The pattern material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "PMtl2Gloss": {
+     "Component1": "The pattern material 2 gloss factor",
+     "Group": "Pattern Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PatternMask1Map": {
+     "SasUiVisible": true
+    },
+    "PatternMask2Map": {
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    }
+   }
+  },
+  "quadwreckv5": {
+   "permutationIndex": 4,
+   "constantBufferBytes": 480,
+   "textures": [
+    "NormalMap",
+    "GlowMap",
+    "AlphaThresholdMap",
+    "DustNoiseMap",
+    "AlbedoMap",
+    "RoughnessMap",
+    "DirtMap",
+    "MaterialMap",
+    "PaintMaskMap"
+   ],
+   "sceneTextures": [
+    "EveSpaceSceneEnvMap",
+    "SSAOMap",
+    "EveSpaceSceneShadowMap",
+    "LightIndexBuffer",
+    "LightBuffer",
+    "LightProfileArray"
+   ],
+   "constants": {
+    "GeneralData": {
+     "vec4": 0,
+     "default": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "GeneralGlowColor": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DiffuseColor": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DiffuseColor": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DiffuseColor": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DiffuseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1FresnelColor": {
+     "vec4": 6,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2FresnelColor": {
+     "vec4": 7,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3FresnelColor": {
+     "vec4": 8,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4FresnelColor": {
+     "vec4": 9,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1Gloss": {
+     "vec4": 10,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2Gloss": {
+     "vec4": 11,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3Gloss": {
+     "vec4": 12,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4Gloss": {
+     "vec4": 13,
+     "default": [
+      0.4000000059604645,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl1DustDiffuseColor": {
+     "vec4": 14,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl2DustDiffuseColor": {
+     "vec4": 15,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl3DustDiffuseColor": {
+     "vec4": 16,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "Mtl4DustDiffuseColor": {
+     "vec4": 17,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "WreckColor": {
+     "vec4": 28,
+     "default": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "WreckFactors": {
+     "vec4": 29,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "annotations": {
+    "AlbedoMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "AlphaThresholdMap": {
+     "LodUvScale0": "WreckFactors.x",
+     "SasUiVisible": true,
+     "Tr2sRGB": true
+    },
+    "DirtMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "DustNoiseMap": {
+     "LodUvScale0": 20,
+     "SasUiVisible": true
+    },
+    "EveSpaceSceneEnvMap": {
+     "SasUiVisible": false,
+     "Tr2sRGB": true
+    },
+    "EveSpaceSceneShadowMap": {
+     "AutoRegister": true
+    },
+    "GeneralData": {
+     "Component1": "PaintMapInfluence",
+     "Component2": "UvSetSelector",
+     "Group": "General",
+     "SasUiDescription": "Various values for the whole shader",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "GeneralGlowColor": {
+     "Group": "General",
+     "SasUiDescription": "The main glow color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "GlowMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "LightBuffer": {
+     "AutoRegister": true
+    },
+    "LightIndexBuffer": {
+     "AutoRegister": true
+    },
+    "LightProfileArray": {
+     "AutoRegister": true
+    },
+    "MaterialMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "Mtl1DiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1DustDiffuseColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1FresnelColor": {
+     "Group": "Material 1",
+     "SasUiDescription": "The material 1 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl1Gloss": {
+     "Component1": "The material 1 gloss factor",
+     "Group": "Material 1",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl2DiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2DustDiffuseColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2FresnelColor": {
+     "Group": "Material 2",
+     "SasUiDescription": "The material 2 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl2Gloss": {
+     "Component1": "The material 2 gloss factor",
+     "Group": "Material 2",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl3DiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3DustDiffuseColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3FresnelColor": {
+     "Group": "Material 3",
+     "SasUiDescription": "The material 3 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl3Gloss": {
+     "Component1": "The material 3 gloss factor",
+     "Group": "Material 3",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Mtl4DiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 diffuse color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4DustDiffuseColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 dirt albedo color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4FresnelColor": {
+     "Group": "Material 4",
+     "SasUiDescription": "The material 4 fresnel color",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "Mtl4Gloss": {
+     "Component1": "The material 4 gloss factor",
+     "Group": "Material 4",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "NormalMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "PaintMaskMap": {
+     "HasTransparency": true,
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "RoughnessMap": {
+     "LodUvScale0": 1,
+     "SasUiVisible": true
+    },
+    "SSAOMap": {
+     "SasUiVisible": false
+    },
+    "WreckColor": {
+     "Group": "Wreck",
+     "SasUiDescription": "Color of the wreck spots",
+     "SasUiVisible": true,
+     "UIWidget": "LinearColor"
+    },
+    "WreckFactors": {
+     "Component1": "WreckMapScaleUV",
+     "Component2": "WreckMapSharpness",
+     "Component3": "WreckGlowIntensity",
+     "Component4": "WreckGlowFlickerSpeed",
+     "Group": "Wreck",
+     "SasUiDescription": "Parameters for the wrecking",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    }
+   }
+  },
+  "fxv5": {
+   "permutationIndex": 0,
+   "constantBufferBytes": 96,
+   "textures": [
+    "LayerMaskMap",
+    "Layer1Map",
+    "Layer2Map"
+   ],
+   "sceneTextures": [],
+   "constants": {
+    "FresnelFactors": {
+     "vec4": 0,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Layer1Transform": {
+     "vec4": 1,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Layer2Transform": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Layer1Scroll": {
+     "vec4": 3,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "Layer2Scroll": {
+     "vec4": 4,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "BaseColor": {
+     "vec4": 5,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "BaseColor": {
+     "Group": "FX",
+     "SasUiDescription": "Effect base color",
+     "SasUiVisible": true,
+     "UIWidget": "Color"
+    },
+    "FresnelFactors": {
+     "Component1": "Fresnel Power",
+     "Component2": "Multiply",
+     "Component3": "DotProductShift",
+     "Component4": "ClipSphereFactor",
+     "Group": "Material",
+     "SasUiDescription": "( Fresnel Power, Mult factor, Dot product shift, clipShpere )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed",
+     "Validation": "self.x > 0",
+     "ValidationMessage": "Fresnel Power must be more than 0."
+    },
+    "Layer1Map": {
+     "SasUiVisible": true
+    },
+    "Layer1Scroll": {
+     "Component1": "Scroll Speed U",
+     "Component2": "Scroll Speed V",
+     "Component3": "Scroll Offset U",
+     "Component4": "Scroll Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scroll speed u, scroll speed v, scroll offset u, scroll offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Layer1Transform": {
+     "Component1": "Scale U",
+     "Component2": "Scale V",
+     "Component3": "Offset U",
+     "Component4": "Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scale u, scale v, offset u, offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Layer2Map": {
+     "SasUiVisible": true
+    },
+    "Layer2Scroll": {
+     "Component1": "Scroll Speed U",
+     "Component2": "Scroll Speed V",
+     "Component3": "Scroll Offset U",
+     "Component4": "Scroll Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scroll speed u, scroll speed v, scroll offset u, scroll offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Layer2Transform": {
+     "Component1": "Scale U",
+     "Component2": "Scale V",
+     "Component3": "Offset U",
+     "Component4": "Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scale u, scale v, offset u, offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "LayerMaskMap": {
+     "SasUiVisible": true
+    }
+   }
+  },
+  "fxdistortionv5": {
+   "permutationIndex": 0,
+   "constantBufferBytes": 48,
+   "textures": [
+    "Layer2Map",
+    "DistortionMap"
+   ],
+   "sceneTextures": [],
+   "constants": {
+    "FresnelFactors": {
+     "vec4": 0,
+     "default": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "MAX_DISTORTION_OFFSET": {
+     "vec4": 1,
+     "default": [
+      64
+     ]
+    },
+    "DistortionFactors": {
+     "vec4": 2,
+     "default": [
+      1,
+      1,
+      10000,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "DistortionFactors": {
+     "Component1": "Distortion amount",
+     "Component2": "Chromatic refraction",
+     "Component3": "Falloff",
+     "Component4": "Bumpiness",
+     "Group": "Distortion",
+     "SasUiDescription": "Distortion factors",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "DistortionMap": {
+     "SasUiVisible": true
+    },
+    "FresnelFactors": {
+     "Component1": "Fresnel Power",
+     "Component2": "Multiply",
+     "Component3": "DotProductShift",
+     "Component4": "ClipSphereFactor",
+     "Group": "Material",
+     "SasUiDescription": "( Fresnel Power, Mult factor, Dot product shift, clipShpere )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed",
+     "Validation": "self.x > 0",
+     "ValidationMessage": "Fresnel Power must be more than 0."
+    },
+    "Layer1Scroll": {
+     "Component1": "Scroll Speed U",
+     "Component2": "Scroll Speed V",
+     "Component3": "Scroll Offset U",
+     "Component4": "Scroll Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scroll speed u, scroll speed v, scroll offset u, scroll offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Layer1Transform": {
+     "Component1": "Scale U",
+     "Component2": "Scale V",
+     "Component3": "Offset U",
+     "Component4": "Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scale u, scale v, offset u, offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Layer2Map": {
+     "SasUiVisible": true
+    },
+    "Layer2Scroll": {
+     "Component1": "Scroll Speed U",
+     "Component2": "Scroll Speed V",
+     "Component3": "Scroll Offset U",
+     "Component4": "Scroll Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scroll speed u, scroll speed v, scroll offset u, scroll offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    },
+    "Layer2Transform": {
+     "Component1": "Scale U",
+     "Component2": "Scale V",
+     "Component3": "Offset U",
+     "Component4": "Offset V",
+     "Group": "FX",
+     "SasUiDescription": "( scale u, scale v, offset u, offset v )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    }
+   }
+  },
+  "planeglow": {
+   "permutationIndex": 0,
+   "constantBufferBytes": 16,
+   "textures": [
+    "Layer1Map",
+    "Layer2Map",
+    "MaskMap"
+   ],
+   "sceneTextures": [
+    "EveSceneFogVolumeMap"
+   ],
+   "constants": {
+    "PlaneData": {
+     "vec4": 0,
+     "default": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "annotations": {
+    "EveSceneFogVolumeMap": {
+     "AutoRegister": true
+    },
+    "Layer1Map": {
+     "SasUiVisible": true
+    },
+    "Layer2Map": {
+     "SasUiVisible": true
+    },
+    "MaskMap": {
+     "SasUiVisible": true
+    },
+    "PlaneData": {
+     "Component1": "Power of fade angle",
+     "Component2": "Mask atlas size",
+     "Component3": "Atlas Aspect Ratio X",
+     "Component4": "Atlas Aspect Ratio 4",
+     "Group": "Planes",
+     "SasUiDescription": "( fadeAngle, atlasSize, atlasAspectRatioX, atlasAspectRatioY )",
+     "SasUiVisible": true,
+     "UIWidget": "VectorMixed"
+    }
+   }
+  },
+  "spotlightconepool": {
+   "permutationIndex": 0,
+   "constantBufferBytes": 0,
+   "textures": [
+    "TextureMap"
+   ],
+   "sceneTextures": [
+    "EveSceneFogVolumeMap"
+   ],
+   "constants": {},
+   "annotations": {
+    "EveSceneFogVolumeMap": {
+     "AutoRegister": true
+    },
+    "TextureMap": {
+     "SasUiVisible": true
+    },
+    "zOffset": {
+     "Group": "Spotlight",
+     "SasUiVisible": true
+    }
+   }
+  },
+  "spotlightglowpool": {
+   "permutationIndex": 0,
+   "constantBufferBytes": 0,
+   "textures": [
+    "TextureMap"
+   ],
+   "sceneTextures": [
+    "EveSceneFogVolumeMap",
+    "DepthMap"
+   ],
+   "constants": {},
+   "annotations": {
+    "DepthMap": {
+     "AutoRegister": true
+    },
+    "EveSceneFogVolumeMap": {
+     "AutoRegister": true
+    },
+    "TextureMap": {
+     "SasUiVisible": true
+    }
+   }
+  }
+ }
+}

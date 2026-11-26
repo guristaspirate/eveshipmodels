@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101217"><title>Hangar — EVE Ship Archive</title>
+<link rel="stylesheet" href="/static/styles.css">
+<script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" aria-label="Hangar home"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 25V10l12-6 12 6v15l-12 4L4 25Z" stroke="currentColor" stroke-width="1.5"/><path d="m4 10 12 6 12-6M16 16v13M10 13v9l6 3 6-3v-9" stroke="currentColor" stroke-width="1.5"/></svg><span>HANGAR<span class="brand-sub">EVE SHIP ARCHIVE</span></span></a>
+  <nav class="topnav" aria-label="Main navigation"><button class="nav-active" id="nav-library">Ship library</button><button id="nav-favorites">Favorites <span id="favorite-count">0</span></button></nav>
+  <div class="top-actions"><span class="local-badge" id="connection">LOCAL LIBRARY</span><button class="button button-secondary" id="bundle-download" data-bundle-download>Download ready models <span id="ready-badge">1</span></button></div>
+</header>
+<main class="workspace">
+ <aside class="catalog-panel" aria-label="Ship catalogue">
+  <div class="catalog-heading"><div><span class="eyebrow">THE COLLECTION</span><h1>Ship library <span id="catalog-count">—</span></h1></div><button class="icon-button" id="refresh" aria-label="Refresh library" title="Refresh library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6 7a7 7 0 0 1 11-1l3 3M4 15l3 3a7 7 0 0 0 11-1"/></svg></button></div>
+  <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search ships or type ID" autocomplete="off" aria-label="Search ships"><kbd>/</kbd></label>
+  <div class="filter-row"><label class="select-wrap"><span class="sr-only">Hull group</span><select id="group-filter"><option value="">All hull classes</option></select></label><label class="ready-filter"><input id="ready-filter" type="checkbox"><span>Ready</span></label></div>
+  <div class="list-meta"><span id="results-count">Loading catalogue…</span><span>NAME / HULL CLASS</span></div>
+  <div id="ship-list" class="ship-list" aria-label="Ships" aria-busy="true"></div>
+  <button class="load-more" id="load-more" hidden>Show more ships</button>
+  <div class="catalog-footer"><span class="live-indicator"></span><span id="library-summary">Connecting to local library</span></div>
+   <button class="button button-secondary mobile-bundle" data-bundle-download>Download ready models ZIP</button>
+ </aside>
+ <section class="stage-panel" aria-label="Selected ship preview">
+  <div class="stage-header"><div class="breadcrumbs">SHIP LIBRARY <span>/</span><span id="selected-breadcrumb">RIFTER</span></div><div class="stage-pills"><span class="pill" id="preview-kind">3D MODEL</span><button class="icon-button" id="selected-favorite" aria-label="Favorite selected ship" title="Favorite ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></button></div></div>
+  <div id="viewport" class="viewport" tabindex="0" aria-label="Interactive ship model. Drag to rotate, scroll to zoom, or use the view controls.">
+   <div class="viewport-lines" aria-hidden="true"></div><div class="stage-title"><span class="eyebrow" id="ship-class">MINMATAR / FRIGATE</span><h2 id="ship-name">Rifter</h2><p id="ship-subtitle">Authentic EVE geometry. Ready to explore.</p></div>
+   <img id="reference-image" class="reference-image" alt="" hidden>
+   <div class="model-loader" id="model-loader" role="status" hidden><span class="loader-orbit"></span><span id="model-loading-text">Loading model…</span><progress id="model-progress" max="100"></progress></div>
+   <div class="model-message" id="model-message" hidden><span id="model-message-text"></span><button class="button button-primary" id="stage-prepare">Prepare 3D model</button></div>
+   <div class="view-toolbar" aria-label="View controls"><button id="orbit-toggle" title="Toggle automatic rotation" aria-pressed="false">Auto rotate</button><span></span><button id="wireframe-toggle" aria-pressed="false">Wireframe</button><span></span><button id="reset-view">Reset view</button></div>
+   <div class="stage-corner" id="stage-corner">DRAG TO ORBIT <span>·</span> SCROLL TO ZOOM</div>
+  </div>
+  <div class="model-bar"><div class="model-metrics"><div><span>VERTICES</span><strong id="metric-vertices">—</strong></div><div><span>TRIANGLES</span><strong id="metric-triangles">—</strong></div><div><span>MATERIALS</span><strong id="metric-materials">—</strong></div><div><span>FILE SIZE</span><strong id="metric-size">—</strong></div></div><button class="button button-primary" id="main-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span>Download GLB</span></button></div>
+  <div class="stage-footnote"><span id="fidelity-label">Source-derived PBR preview</span><button id="queue-toggle" class="queue-toggle" hidden>Preparation queue <span id="queue-count">0</span></button></div>
+ </section>
+ <aside class="inspector" aria-label="Asset inspector">
+  <div class="inspector-heading"><span class="eyebrow">ASSET INSPECTOR</span><span class="format-tag">GLB 2.0</span></div>
+  <div class="inspector-tabs" role="tablist" aria-label="Asset information"><button id="tab-details" role="tab" aria-selected="true" aria-controls="panel-details">Details</button><button id="tab-textures" tabindex="-1" role="tab" aria-selected="false" aria-controls="panel-textures">Textures</button><button id="tab-source" tabindex="-1" role="tab" aria-selected="false" aria-controls="panel-source">Source</button></div>
+  <div class="inspector-content"><section id="panel-details" role="tabpanel" aria-labelledby="tab-details"></section><section id="panel-textures" role="tabpanel" aria-labelledby="tab-textures" hidden></section><section id="panel-source" role="tabpanel" aria-labelledby="tab-source" hidden></section></div>
+  <div class="inspector-footer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4v5c0 5-8 9-8 9s-8-4-8-9V7l8-4Z"/><path d="m8 12 3 3 5-6"/></svg><span>Original EVE assets<br><small>Prepared and stored on your Mac</small></span></div>
+ </aside>
+</main>
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog id="queue-dialog"><div class="dialog-heading"><div><span class="eyebrow">LOCAL EXTRACTION</span><h2>Preparation queue</h2></div><button class="icon-button" id="close-queue" aria-label="Close queue">×</button></div><div id="queue-list"></div><p class="muted">One ship is processed at a time. Existing models stay available.</p></dialog>
+<script type="module" src="/static/app.js"></script>
+</body></html>

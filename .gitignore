@@ -1,0 +1,10 @@
+node_modules/
+data/*
+!data/catalog.json
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
