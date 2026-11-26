@@ -1,5 +1,7 @@
 """Loopback-only EVE model catalogue, bounded extraction queue and asset downloads."""
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+import fcntl
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import argparse
 import hashlib
@@ -22,6 +24,16 @@ ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'data'
 MAX_QUEUE=8
 MAX_BUNDLE_BYTES=512*1024*1024
+
+
+@contextmanager
+def workspace_lock(data=DATA):
+    data.mkdir(parents=True,exist_ok=True)
+    with (data/'server.lock').open('a') as lock:
+        try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        except BlockingIOError as error:
+            raise RuntimeError('Another app or bulk downloader is using this workspace. Stop it, or connect the downloader with --server http://127.0.0.1:8766.') from error
+        yield
 
 
 class ApiError(Exception):
@@ -353,21 +365,30 @@ def create_server(port=8766,library=None):
     return server
 
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--port',type=int,default=8766)
-    args=parser.parse_args()
-    server=create_server(args.port)
+def run_server(port):
+    server=create_server(port)
     print(f'EVE Ship Model Library: http://127.0.0.1:{server.server_port}',flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         pass
     finally:
-        for process in list(server.library.processes.values()):
-            process.kill()
-        server.library.executor.shutdown(wait=False,cancel_futures=True)
+        with server.library.lock:
+            job_ids=list(server.library.jobs)
+        for job_id in job_ids:server.library.cancel(job_id)
+        server.library.executor.shutdown(wait=True,cancel_futures=True)
         server.server_close()
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--port',type=int,default=8766)
+    args=parser.parse_args()
+    try:
+        with workspace_lock():
+            run_server(args.port)
+    except RuntimeError as error:
+        parser.exit(1,f'{error}\n')
 
 
 if __name__=='__main__':main()

@@ -8,3 +8,7 @@ __pycache__/
 .env.*
 !.env.example
 *.log
+
+*.glb
+download-report.json
+.bulk-download.lock

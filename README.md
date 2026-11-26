@@ -77,6 +77,34 @@ Open **http://127.0.0.1:8766/** in your browser. Keep Terminal open while using 
 
 Favorites are stored in your browser. Prepared models and source caches are stored in the app's `data/` directory and persist between restarts. Nothing is uploaded by the app. Reference thumbnails come directly from CCP's image service; preparation uses public CCP ESI and the official resource CDN. Existing models remain available while another model is prepared.
 
+## Download all models automatically
+
+After installation/setup, stop any app server running **from this same folder**, then run:
+
+```sh
+python3 scripts/download_all.py
+```
+
+The script starts its own temporary local server, prepares ships one at a time and saves verified GLBs to **`data/downloads/`**. It stops that private server when finished. No browser is required. A full batch can take hours and use substantial disk space for both models and resource caches. This command does not guarantee that every catalogue entry can convert; known unsupported entries are skipped and other failures are recorded while the batch continues.
+
+Choose another output folder:
+
+```sh
+python3 scripts/download_all.py --output "$HOME/Downloads/EVE-Ship-GLBs"
+```
+
+To use an app that is already running, leave it open and connect to it instead:
+
+```sh
+python3 scripts/download_all.py --server http://127.0.0.1:8766
+```
+
+Use `--ready-only` to download existing prepared models without starting any conversions. Use `--published-only` to exclude legacy types, `--type-id 587` (repeatable) for specific ships, or `--limit 5` for a small trial. Ready models are processed first. `--timeout 1800` controls the maximum wait per ship, including queue time; increase it when sharing an app with a long existing queue.
+
+**Resume by rerunning the same command with the same output folder.** Existing GLBs are checked against the server manifest's size and SHA-256 before being skipped. Downloads are written to temporary files and moved into place only after verification. Press Control+C to stop; a conversion on a shared app can finish in the background. The private server cancels its own outstanding jobs on exit. Different servers cannot write this workspace concurrently, and different batch processes cannot write the same output folder concurrently.
+
+`download-report.json` in the output folder records downloaded files, checksums, skipped entries and failure reasons. Failed conversions are not retried automatically on subsequent runs; add **`--retry-failed`** when you want to try them again. Interrupted entries are retried. Exit codes: `0` means the selected batch finished without conversion/download failures (unsupported skips are still possible), `2` means some ships failed, `1` means a fatal setup/connection/file error stopped the batch, and `130` means you interrupted it. Read the report to see exactly which ships were exported.
+
 ## Conversion limits
 
 The included catalogue snapshot has **588 entries across 48 published hull groups**, including unpublished/legacy types. Publication and graphics references are checked individually; an unpublished type such as Dagger can still have usable assets. The UI labels legacy types instead of rejecting them automatically.
@@ -141,7 +169,7 @@ The tests use synthetic fixtures and temporary local HTTP ports; they do not dow
 - `extract.mjs`: resource resolution/integrity checks, native decoding, material conversion and independent glTF validation.
 - `pipeline/`: DDS/PNG handling, material bake and GLB writing.
 - `static/`: catalogue, inspector and Three.js viewer.
-- `scripts/`: setup, cache configuration and metadata refresh.
+- `scripts/`: setup, cache configuration, metadata refresh and resumable bulk GLB downloads.
 - `data/catalog.json`: public metadata snapshot. All other `data/` files are local and ignored by Git.
 
 The server binds only to **127.0.0.1**. It checks Host and write origins but is intended for trusted local use, with no multi-user authentication. Do not expose it through a public proxy or tunnel.
