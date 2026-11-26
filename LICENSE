@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Asset ownership and license scope (additional notice)
+----------------------------------------------------
+The MIT license above applies only to this project's original software.
+It does not apply to EVE Online ship models, textures, artwork, reference
+renders, game data or trademarks. These are the intellectual property of
+Fenris Creations (formerly CCP Games) and/or its licensors. Extracting,
+converting or exporting those assets does not transfer ownership or grant
+additional rights to use, modify, redistribute or sell them. See
+ASSET-NOTICE.md for the asset notice and links to official policies.
+Third-party software retains its own licenses and notices.

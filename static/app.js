@@ -51,7 +51,7 @@ function renderInspector(){
   addGroup('ORIGINAL TEXTURE CHANNELS',model.textureSources.map(t=>({name:t.name.replace(/\.dds$/i,''),file:t.file})));
   addGroup('DERIVED GLTF MATERIAL MAPS',model.materialMaps.flatMap(m=>Object.entries(m).filter(([key])=>key!=='name').map(([key,file])=>({name:`${m.name.replace('area_','')} · ${key}`,file}))));
  }
- const source=$('#panel-source');source.replaceChildren(element('p',{class:'texture-note'},'Assets are read from your EVE cache or fetched from CCP’s official resource CDN. Original ownership remains with CCP. Local extraction does not grant redistribution rights.'));
+ const source=$('#panel-source');source.replaceChildren(element('p',{class:'texture-note'},'EVE models, textures and artwork are the intellectual property of Fenris Creations (formerly CCP Games) and/or its licensors. The app’s MIT license does not cover these assets. Local extraction or conversion grants no additional usage or redistribution rights.'));
  if(model)source.append(information('PROVENANCE',[['Client build',model.clientBuild],['Geometry','Authentic EVE GR2'],['Conversion','Native macOS'],['Storage','This machine']]),element('h3',{class:'eyebrow'},'SOF DNA'),element('p',{class:'source-code'},model.dna),element('h3',{class:'eyebrow'},'GLB SHA-256'),element('p',{class:'source-code'},model.sha256),element('p',{class:'texture-note'},'Raw source coordinates are preserved. Physical scale, animation, attachment effects and exact game appearance still require verification.'));
  else source.append(element('div',{class:'empty-card'},'The catalogue identity comes from CCP ESI. Detailed asset provenance is recorded when a model is prepared.'));
 }
@@ -59,7 +59,7 @@ function renderSelection(){
  const ship=state.detail;if(!ship)return;const model=ship.model,job=ship.job,busy=['running','queued'].includes(job?.status),blocked=!model&&['unsupported','unavailable'].includes(ship.preparation?.status);
  $('#ship-name').textContent=ship.name;$('#selected-breadcrumb').textContent=ship.name.toUpperCase();$('#ship-class').textContent=model?`${model.dna.split(':')[2].toUpperCase()} / ${ship.group.toUpperCase()}`:ship.group.toUpperCase();
  $('#ship-subtitle').textContent=model?(ship.published===false?'Legacy type · original geometry · adapted materials.':'Original geometry. Source-derived materials.'):`Ship type ${ship.typeId} · original EVE reference image`;
- $('#preview-kind').textContent=model?'3D MODEL':'REFERENCE IMAGE';$('#fidelity-label').textContent=model?'Source-derived static PBR preview':'Reference image courtesy of CCP · 3D model not prepared';
+ $('#preview-kind').textContent=model?'3D MODEL':'REFERENCE IMAGE';$('#fidelity-label').textContent=model?'Source-derived static PBR preview':'Reference image courtesy of Fenris Creations · 3D model not prepared';
  for(const [id,value]of [['vertices',model?.vertices],['triangles',model?.triangles],['materials',model?.materials]])$(`#metric-${id}`).textContent=value===undefined?'—':number(value);
  $('#metric-size').textContent=model?bytes(model.bytes):'—';
  setAction(model?'Download GLB':blocked?(ship.preparation.status==='unsupported'?'Adapter required':'Model unavailable'):busy?(job.status==='queued'?'Queued for preparation':'Preparing model…'):'Prepare model',busy||blocked);

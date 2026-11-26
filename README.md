@@ -2,6 +2,8 @@
 
 Browse EVE ships, prepare authentic local model exports, inspect them in 3D, and download textured GLB models and PNG texture maps. Runs on your own machine at **http://127.0.0.1:8766/**. No account, API key, Docker, Wine or hosted service is needed for the app.
 
+**Asset ownership:** EVE Online ship models, textures, artwork and other game assets are the property of **Fenris Creations (formerly CCP Games) and/or its licensors**. They are **not covered by this project’s MIT software license**. Extraction or conversion to GLB does not transfer ownership or grant additional usage or redistribution rights. See [Asset ownership and usage](ASSET-NOTICE.md).
+
 **Native Apple Silicon macOS is the tested platform.** Other systems may work with a manually configured EVE cache, but have not been validated. The app is an experimental asset converter: not every ship can be exported yet. See [conversion limits](#conversion-limits).
 
 ## Install on macOS
@@ -176,4 +178,6 @@ The server binds only to **127.0.0.1**. It checks Host and write origins but is 
 
 ## License and attribution
 
-Original app software is MIT licensed; see [LICENSE](LICENSE). Adapted code and dependencies retain their own licenses; see [third-party notices](third-party/README.md). EVE models, textures, reference renders and trademarks remain their owners' property. The software license grants no rights to redistribute game assets. This is an unofficial community project, not affiliated with or endorsed by CCP Games.
+The MIT license covers this project's **original software only**; see [LICENSE](LICENSE). It does not license EVE Online models, textures, artwork, reference renders, game data or trademarks. Those assets remain the intellectual property of **Fenris Creations (formerly CCP Games) and/or its licensors**, including when extracted, converted, embedded in a GLB or exported by this tool.
+
+Read [Asset ownership and usage](ASSET-NOTICE.md) for the distinction between the app's software license and game-asset rights, with links to official policies. Adapted code and dependencies retain their own licenses; see [third-party notices](third-party/README.md). No extracted models or textures are distributed in this repository. This is an unofficial community project, not affiliated with, sponsored by or endorsed by Fenris Creations.
